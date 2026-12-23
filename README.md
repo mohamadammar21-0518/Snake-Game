@@ -12,17 +12,11 @@ A fun and simple Snake game built using **Python** and **Pygame**.
 - Sound effects when eating food
 - Game over screen
 
-## 🛠️ Requirements
+## Run locally
 
-- Python 3.x
-- Pygame library
-  
-To install Pygame, just open your terminal and type:  
-"pip install pygame"
+The [game code](SnakeGame/Snake.py) handles drawing, food placement, audio, and high-score persistence. Run these commands on Windows from the repository root so Pygame can find the bundled music and artwork.
 
-After installing Pygame, run your Snake game using:
-"python Snake.py"  or "python -u "path of python file"
-
-
-
-
+```powershell
+python -m pip install pygame
+python SnakeGame/Snake.py
+```
